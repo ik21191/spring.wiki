@@ -1,1 +1,20 @@
-Welcome to the spring wiki!
+_**IoC**_ : Definition1 : Inversion of Control is a principle in software engineering by which the control of objects or portions of a program is transferred to a container or framework. It’s most often used in the context of object-oriented programming.
+
+Definition2: Inversion of control is the principle where the control flow of a program is inverted that is, instead of the programmer controlling the flow of a program, the external sources (framework, services, other components) take control of it.
+
+_**Reference**_ : http://www.baeldung.com/inversion-control-and-dependency-injection-in-spring
+
+The _org.springframework.beans.factory.BeanFactory_ is the actual representation of the Spring _**IoC**_
+Container  that is responsible for containing and otherwise managing the aforementioned beans.
+The _**BeanFactory**_ interface is the central _**IoC**_ container interface in Spring. Its responsibilities include
+Instantiating or sourcing application objects, configuring such objects, and assembling the dependencies
+between these objects.
+
+There are a number of implementations of the BeanFactory interface that come supplied straight out-of-the-box
+with Spring. The most commonly used _**BeanFactory**_ implementation is the _**XmlBeanFactory**_ class. This
+implementation allows you to express the objects that compose your application, and the doubtless rich
+interdependencies between such objects, in terms of XML. The _**XmlBeanFactory**_ takes this XML configuration metadata and uses it to create a fully configured system or application.
+
+For _**BeanFactory**_ implementation class is _**XmlBeanFactory**_.
+For _**ApplicationContext**_ there is no need of Resource.
+_**ApplicationContext**_ context = new _**ClassPathXmlApplicationContext(“bean.xml”)**_;
