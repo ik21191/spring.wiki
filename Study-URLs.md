@@ -7,3 +7,12 @@ Definition of Spring <br/>
 <br/>http://www.javarticles.com/2015/05/spring-lookup-method-example.html
 <br/>Spring Autowire explanation:
 <br/>https://www.journaldev.com/2623/spring-autowired-annotation
+
+We can't use overloaded constructor for @Autowire by constructor <br/>
+https://stackoverflow.com/questions/37893855/spring-overloaded-constructor-autowiring<br/>
+
+Study URLs<br/>
+https://howtodoinjava.com/spring/spring-core/spring-beans-autowiring-concepts/ <br/>
+http://www.mkyong.com/spring/spring-auto-wiring-beans-in-xml/<br/>
+http://www.mkyong.com/spring/spring-auto-wiring-beans-with-autowired-annotation/
+
