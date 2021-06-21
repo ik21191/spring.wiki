@@ -1,3 +1,5 @@
+**Definition** : https://java2blog.com/introduction-to-spring-framework/
+
 https://www.journaldev.com/2888/spring-tutorial-spring-core-tutorial
 
 _**IoC**_ : Definition1 : Inversion of Control is a principle in software engineering by which the control of objects or portions of a program is transferred to a container or framework. It’s most often used in the context of object-oriented programming.
