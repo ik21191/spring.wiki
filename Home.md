@@ -1,3 +1,7 @@
+**What is Spring Framework and how it works?**
+
+Spring is a powerful lightweight application development framework used for Java Enterprise Edition (JEE). In a way, it is a framework of frameworks because it provides support to various frameworks such as Struts, Hibernate, Tapestry, EJB, JSF, etc. The framework in a broader sense can be defined as a structure using which you can solve many technical problems. You can say that the Spring Framework is a comprehensive tool for supporting applications using Java programming language.
+
 **Definition** : https://java2blog.com/introduction-to-spring-framework/
 
 https://www.journaldev.com/2888/spring-tutorial-spring-core-tutorial
