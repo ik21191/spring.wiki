@@ -12,6 +12,10 @@ The basic concept of the Dependency Injection or Inversion of Control is that, p
 
 https://www.journaldev.com/2888/spring-tutorial-spring-core-tutorial
 
+https://www.journaldev.com/2461/spring-ioc-bean-example-tutorial
+
+https://www.journaldev.com/16966/spring-annotations
+
 _**IoC**_ : Definition1 : Inversion of Control is a principle in software engineering by which the control of objects or portions of a program is transferred to a container or framework. It’s most often used in the context of object-oriented programming.
 
 Definition2: Inversion of control is the principle where the control flow of a program is inverted that is, instead of the programmer controlling the flow of a program, the external sources (framework, services, other components) take control of it.
