@@ -36,3 +36,10 @@ interdependencies between such objects, in terms of XML. The _**XmlBeanFactory**
 For _**BeanFactory**_ implementation class is _**XmlBeanFactory**_.
 For _**ApplicationContext**_ there is no need of Resource.
 _**ApplicationContext**_ context = new _**ClassPathXmlApplicationContext(“bean.xml”)**_;
+
+
+**::::::::::::::::::::Explanation of ContextLoaderListner and DispatcherServlet::::::::::::::::::::**
+
+https://howtodoinjava.com/spring-mvc/contextloaderlistener-vs-dispatcherservlet/
+
+https://www.codesenior.com/en/tutorial/Spring-ContextLoaderListener-And-DispatcherServlet-Concepts
