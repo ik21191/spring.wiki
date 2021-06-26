@@ -8,6 +8,8 @@ Definition of Spring <br/>
 <br/>Spring Autowire explanation:
 <br/>https://www.journaldev.com/2623/spring-autowired-annotation
 
+https://stackoverflow.com/questions/6827752/whats-the-difference-between-component-repository-service-annotations-in
+
 We can't use overloaded constructor for @Autowire by constructor <br/>
 https://stackoverflow.com/questions/37893855/spring-overloaded-constructor-autowiring<br/>
 
