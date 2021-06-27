@@ -45,3 +45,5 @@ https://howtodoinjava.com/spring-mvc/contextloaderlistener-vs-dispatcherservlet/
 https://www.codesenior.com/en/tutorial/Spring-ContextLoaderListener-And-DispatcherServlet-Concepts
 
 https://javabeat.net/spring-mvc-application-context/
+
+**Spring aware interfaces** : http://javainsimpleway.com/spring-aware-interfaces-for-beans/
