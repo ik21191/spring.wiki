@@ -4,6 +4,10 @@
 4. **Persistence context** defines a scope under which particular entity instances are created, persisted, and removed.
 5. A **persistence context** is like a cache which contains a set of persistent entities , So once the transaction is finished, all persistent objects are detached from the **EntityManager**'s persistence context and are no longer managed.
 
+https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/entity-context.html
+
+https://techrocking.com/jpa-entity-life-cycle-and-persistence-context/
+
 https://dzone.com/articles/jpa-entitymanagerfactory-interface-with-example
 
 https://github.com/ik21191/spring/commit/d52f7c9061796db91cc494ce38dc1b855ac497f0
