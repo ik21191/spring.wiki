@@ -18,5 +18,6 @@ https://howtodoinjava.com/spring/spring-core/spring-beans-autowiring-concepts/ <
 http://www.mkyong.com/spring/spring-auto-wiring-beans-in-xml/<br/>
 http://www.mkyong.com/spring/spring-auto-wiring-beans-with-autowired-annotation/
 
+**Spring and Hibernate Integration:** https://www.journaldev.com/3524/spring-hibernate-integration-example-tutorial
 **Spring transaction management:** https://www.journaldev.com/2603/spring-transaction-management-jdbc-example
 
