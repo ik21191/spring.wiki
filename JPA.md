@@ -1,3 +1,21 @@
+**Persistence Context and Entity Manager**
+
+The Persistence Context and the Entity Manager are two core concepts of the Java Persistence API (JPA). In short:
+
+The Persistence Context is responsible for JPA entity management: When an application loads an entity from the database, the entity is in fact stored in the Persistence Context, so the entity becomes managed by the Persistence Context. Any further change made over that same entity will be monitored by the Persistence Context.
+
+The Persistence Context will also flush changed entities to the database when appropriate. When a transaction commits, the associated Persistence Context will also flush any eventual pending changes to the Database. These are some of the operations that are handled by the Persistence Context.
+
+The Entity Manager is an interface for the application to interact with the Persistence Context.
+There are two distinct types of Persistence Context: Container Managed and Application Managed.
+
+The Container Managed Persistence Context - as the name states - is managed by the enterprise container. The container is responsible for Persistence Context injection into enterprise components, and is also responsible for its disposal at the end of the current transaction.
+
+The Application Managed Persistence Context is managed by the application: The application is responsible for Persistence Context creation and disposal. The application is also required to ensure that the application created Persistence Context is aware of any eventual ongoing transaction.
+
+In the next sections we will see how these two distinct types of Persistence Context interact with the available types of Transaction Management: JTA and Resource Local.
+
+
 1. Entities are managed by **javax.persistence.EntityManager** instance using persistence context.
 2. Each **EntityManager **instance is associated with a **persistence context**.
 3. Within the **persistence context**, the entity instances and their lifecycle are managed.
