@@ -34,3 +34,7 @@ https://github.com/ik21191/spring/commit/d52f7c9061796db91cc494ce38dc1b855ac497f
 
 ### Optimistic Lock:
 https://www.objectdb.com/java/jpa/persistence/lock
+
+## Spring Transaction Management:
+https://www.marcobehler.com/guides/spring-transaction-management-transactional-in-depth<br/>
+https://dzone.com/articles/bountyspring-transactional-management
