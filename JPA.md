@@ -39,3 +39,6 @@ https://www.objectdb.com/java/jpa/persistence/lock
 https://www.marcobehler.com/guides/spring-transaction-management-transactional-in-depth<br/>
 https://dzone.com/articles/bountyspring-transactional-management<br/>
 **Step by Step configuration :** https://www.netjstech.com/2018/08/transaction-management-in-spring.html
+
+## Transaction Propagation:
+https://www.techgeeknext.com/spring-boot/spring-boot-transaction-propagation
