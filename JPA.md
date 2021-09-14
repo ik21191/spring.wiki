@@ -34,6 +34,7 @@ https://github.com/ik21191/spring/commit/d52f7c9061796db91cc494ce38dc1b855ac497f
 
 ### Optimistic Lock:
 #### JPA:
+https://arnoldgalovics.com/pessimistic-locking-in-jpa-hibernate/ <BR/>
 https://www.objectdb.com/java/jpa/persistence/lock <BR/>
 https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/pessimistic-lock.html
 #### Hibernate:
