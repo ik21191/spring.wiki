@@ -37,6 +37,8 @@ For _**BeanFactory**_ implementation class is _**XmlBeanFactory**_.
 For _**ApplicationContext**_ there is no need of Resource.
 _**ApplicationContext**_ context = new _**ClassPathXmlApplicationContext(“bean.xml”)**_;
 
+**How to configure lazy beans in ApplicationContext:** https://howtodoinjava.com/spring5/core/spring-bean-eager-vs-lazy-init/
+
 
 **::::::::::::::::::::Explanation of ContextLoaderListner and DispatcherServlet::::::::::::::::::::**
 
