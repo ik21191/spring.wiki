@@ -37,7 +37,11 @@ For _**BeanFactory**_ implementation class is _**XmlBeanFactory**_.
 For _**ApplicationContext**_ there is no need of Resource.
 _**ApplicationContext**_ context = new _**ClassPathXmlApplicationContext(“bean.xml”)**_;
 
-**How to configure lazy beans in ApplicationContext:** https://javabydeveloper.com/using-spring-lazy-annotation/
+**How to configure lazy beans in ApplicationContext:** https://javabydeveloper.com/using-spring-lazy-annotation/<br/>
+## Circular Dependency:
+https://www.logicbig.com/tutorials/spring-framework/spring-core/circular-dependencies.html<br/>
+https://www.javacodemonk.com/handle-unresolved-circular-dependency-in-spring-core-cd11b997
+
 
 
 **::::::::::::::::::::Explanation of ContextLoaderListner and DispatcherServlet::::::::::::::::::::**
