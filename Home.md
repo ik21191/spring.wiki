@@ -38,10 +38,10 @@ For _**ApplicationContext**_ there is no need of Resource.
 _**ApplicationContext**_ context = new _**ClassPathXmlApplicationContext(“bean.xml”)**_;
 
 **How to configure lazy beans in ApplicationContext:** https://javabydeveloper.com/using-spring-lazy-annotation/<br/>
+**Inner Bean:** https://stackoverflow.com/questions/40042493/what-are-inner-beans-in-spring<br/>
 ## Circular Dependency:
 https://www.logicbig.com/tutorials/spring-framework/spring-core/circular-dependencies.html<br/>
 https://www.javacodemonk.com/handle-unresolved-circular-dependency-in-spring-core-cd11b997
-
 
 
 **::::::::::::::::::::Explanation of ContextLoaderListner and DispatcherServlet::::::::::::::::::::**
