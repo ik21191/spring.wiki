@@ -53,3 +53,6 @@ https://www.codesenior.com/en/tutorial/Spring-ContextLoaderListener-And-Dispatch
 https://javabeat.net/spring-mvc-application-context/
 
 **Spring aware interfaces** : http://javainsimpleway.com/spring-aware-interfaces-for-beans/
+
+## Spring Bean Life Cycle:
+https://howtodoinjava.com/spring-core/spring-bean-life-cycle/
