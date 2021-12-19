@@ -41,6 +41,7 @@ https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/pessimistic-lock.html
 https://www.baeldung.com/jpa-optimistic-locking
 
 ## Spring Transaction Management:
+https://emrealtun5444.medium.com/spring-framework-transaction-management-d0e7b3c424ad<br/>
 https://www.marcobehler.com/guides/spring-transaction-management-transactional-in-depth<br/>
 https://dzone.com/articles/bountyspring-transactional-management<br/>
 **Step by Step configuration :** https://www.netjstech.com/2018/08/transaction-management-in-spring.html
